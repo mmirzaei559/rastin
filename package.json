@@ -1,0 +1,89 @@
+{
+  "name": "rastin",
+  "version": "0.1.0",
+  "description": "RTL-first, CSS-variable-safe React primitives for MUI/Emotion apps.",
+  "keywords": [
+    "react",
+    "rtl",
+    "mui",
+    "material-ui",
+    "emotion",
+    "skeleton",
+    "css-variables",
+    "right-to-left",
+    "persian",
+    "arabic",
+    "hydration",
+    "resize-observer"
+  ],
+  "license": "MIT",
+  "author": "Mohammad Mirzaei <mmirzaei559@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mmirzaei559/rastin.git"
+  },
+  "homepage": "https://github.com/mmirzaei559/rastin#readme",
+  "bugs": {
+    "url": "https://github.com/mmirzaei559/rastin/issues"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "html-to-image": ">=1"
+  },
+  "peerDependenciesMeta": {
+    "html-to-image": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.11.0",
+    "stylis": "^4.2.0",
+    "stylis-plugin-rtl": "^2.1.1"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/react": "^16.1.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/stylis": "^4.2.7",
+    "html-to-image": "^1.11.11",
+    "jsdom": "^25.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
